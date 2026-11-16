@@ -60,6 +60,8 @@ dependencies:
   firebase_core: ^4.15.0
   # Reading and writing simple key-value pairs
   shared_preferences: ^2.5.6
+  # A Flutter plugin for securely storing sensitive data using encrypted storage.
+  flutter_secure_storage: ^11.2.0
 
   
 

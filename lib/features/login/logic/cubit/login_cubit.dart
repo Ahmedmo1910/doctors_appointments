@@ -40,6 +40,6 @@ class LoginCubit extends Cubit<LoginState> {
   }
 
   Future<void> saveUserToken(String token) async {
-    await SharedPrefHelper.setData(Constants.userToken, token);
+    await SharedPrefHelper.setSecuredString(Constants.userToken, token);
   }
 }
