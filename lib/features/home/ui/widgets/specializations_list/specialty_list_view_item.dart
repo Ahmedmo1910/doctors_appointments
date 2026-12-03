@@ -3,14 +3,16 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:doctors_appointments/core/helpers/spacing.dart';
 import 'package:doctors_appointments/core/theme/text_styles.dart';
 
-import '../../data/models/specialization_response_model.dart';
+import '../../../data/models/specialization_response_model.dart';
 
-class DoctorSpecialtyListViewItem extends StatelessWidget {
+class SpecialtyListViewItem extends StatelessWidget {
   final SpecializationData specializationData;
+  final int selectedIndex;
   final int itemIndex;
-  const DoctorSpecialtyListViewItem({
+  const SpecialtyListViewItem({
     super.key,
     required this.itemIndex,
+    required this.selectedIndex,
     required this.specializationData,
   });
 

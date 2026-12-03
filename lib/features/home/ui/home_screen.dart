@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
+import 'widgets/doctors_list/doctors_bloc_builder.dart';
 import 'widgets/home_top_bar.dart';
 import 'widgets/home_info_row.dart';
 import 'widgets/doctors_container.dart';
 
 import '../../../core/helpers/spacing.dart';
-import 'widgets/specializations_and_doctors_bloc_builder.dart';
+import 'widgets/specializations_list/specializations_bloc_builder.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -23,7 +24,9 @@ class HomeScreen extends StatelessWidget {
               verticalSpace(24),
               HomeInfoRow(title: "Doctor Specialty"),
               verticalSpace(16),
-              SpecializationsAndDoctorsBlocBuilder(),
+              SpecializationsBlocBuilder(),
+              verticalSpace(8),
+              DoctorsBlocBuilder()
             ],
           ),
         ),
